@@ -30,6 +30,7 @@ Maintained by [nasirazizawan009](https://github.com/nasirazizawan009).
 
 - [Mouse Tester](https://keyboardtester.click/mouse-test.php) - Left/right/middle click and scroll-wheel verification.
 - [Click Speed Test](https://keyboardtester.click/mouse_speed_tester.php) - CPS (clicks per second) measurement.
+- [CPS Test](https://cps-test.co/) - Counts manual clicks per second over preset 1, 2, 5, 10, and 30 second rounds without an account.
 - [DPI Tester](https://keyboardtester.click/mouse_sensitivity_DPI_tester.php) - Calibrate and verify mouse DPI.
 - [Ghost Click Detector](https://keyboardtester.click/ghost-click-detector.php) - Detect double-clicking from a single press.
 - [Scroll Wheel Test](https://keyboardtester.click/scroll-wheel-test.php) - Test scroll wheel accuracy and direction.
@@ -83,4 +84,5 @@ Open a PR adding any free, browser-based, no-login hardware testing tool. Format
 ```markdown
 - [Tool Name](https://example.com/tool) - One-sentence description focused on what the tool measures or detects.
 ```
+
 
