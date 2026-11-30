@@ -44,6 +44,7 @@ Maintained by [nasirazizawan009](https://github.com/nasirazizawan009).
 - [Black Screen Test](https://keyboardtester.click/black-screen-test.php) - Reveal backlight bleed and uniformity issues.
 - [White Screen Test](https://keyboardtester.click/white-screen-test.php) - Detect dust, smudges, and stuck pixels.
 - [Monitor Sharpness Test](https://keyboardtester.click/monitor-sharpness-test.php) - Lagom-style 1-pixel grid plus RGB sub-pixel ruler.
+- [ScreenTest.tools Complete Monitor Test](https://screentest.tools/complete-monitor-test/) - Guided browser checks for dead pixels, uniformity, refresh cadence, and motion, with a downloadable summary.
 
 ## Webcam
 
