@@ -44,6 +44,7 @@ Maintained by [nasirazizawan009](https://github.com/nasirazizawan009).
 - [Black Screen Test](https://keyboardtester.click/black-screen-test.php) - Reveal backlight bleed and uniformity issues.
 - [White Screen Test](https://keyboardtester.click/white-screen-test.php) - Detect dust, smudges, and stuck pixels.
 - [Monitor Sharpness Test](https://keyboardtester.click/monitor-sharpness-test.php) - Lagom-style 1-pixel grid plus RGB sub-pixel ruler.
+- [WhiteScreen.wiki Monitor Test](https://whitescreen.wiki/monitor-test.html) - Free fullscreen suite that checks dead and stuck pixels, gamma 2.2 banding, sharpness, sRGB reference patches, and 0/5/10% gray uniformity.
 
 ## Webcam
 
