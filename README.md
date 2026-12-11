@@ -44,6 +44,7 @@ Maintained by [nasirazizawan009](https://github.com/nasirazizawan009).
 - [Black Screen Test](https://keyboardtester.click/black-screen-test.php) - Reveal backlight bleed and uniformity issues.
 - [White Screen Test](https://keyboardtester.click/white-screen-test.php) - Detect dust, smudges, and stuck pixels.
 - [Monitor Sharpness Test](https://keyboardtester.click/monitor-sharpness-test.php) - Lagom-style 1-pixel grid plus RGB sub-pixel ruler.
+- [Display Checkup](https://www.displaycheckup.com/inspect/oled-monitor/) - Guided OLED monitor inspection covering uniformity, burn-in, retention, and refresh-timing checks, with a locally generated report.
 
 ## Webcam
 
