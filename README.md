@@ -25,6 +25,7 @@ Maintained by [nasirazizawan009](https://github.com/nasirazizawan009).
 - [N-Key Rollover Test](https://keyboardtester.click/n-key-rollover-test.php) - Find your keyboard actual NKRO limit.
 - [Stuck Key Test](https://keyboardtester.click/stuck-key-test.php) - Check for stuck or unresponsive keys.
 - [Typing Test](https://keyboardtester.click/keyboard_typing_test.php) - Words-per-minute and accuracy measurement.
+- [KeyTypeGame Keyboard Test](https://keytypegame.ru/en/keyboard-test) - Shows physical key codes, held combinations and released keys on full-size, TKL and 60% layouts with English and Russian legends.
 
 ## Mouse
 
